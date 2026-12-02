@@ -4,9 +4,9 @@
 
 첫 화면에서 제안을 읽고 근거를 펼치면 어느 후기와 제품 자료에 연결됐는지 확인할 수 있습니다. 보고서 보기에서는 같은 결과가 공유·인쇄하기 좋은 문서로 바뀝니다.
 
-<a href="docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="저장·내보내기 코드에서 생성한 합성 시험 자료 · 기획 화면, 근거, 보고서"></a>
+<a href="https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-harness@37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.mp4"><img src="docs/demo/walkthrough.gif" width="700" alt="저장·내보내기 코드에서 생성한 합성 시험 자료 · 기획 화면, 근거, 보고서"></a>
 
-[시연 영상 재생 · MP4](docs/demo/walkthrough.mp4) · 저장·내보내기 코드에서 생성한 합성 시험 자료 · 기획 화면, 근거, 보고서
+[시연 영상 재생 · MP4](https://cdn.jsdelivr.net/gh/unknownamed/lg-ax-harness@37367cbcb7f7653b5f791a2d7ba3df6fc4e5327f/docs/demo/walkthrough.mp4) · 저장·내보내기 코드에서 생성한 합성 시험 자료 · 기획 화면, 근거, 보고서
 
 ## 생성된 파일에서 검토 화면까지
 
