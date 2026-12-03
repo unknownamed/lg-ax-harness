@@ -18,6 +18,14 @@
 
 에이전트를 사용하려면 [제품 사용설명서](docs/contracts/judge-test.md)에서 첫 질문부터 결과 읽기까지 확인할 수 있습니다. [해커톤 프로젝트](https://github.com/unknownamed/lg-ax-2026) · [배포 저장소](https://github.com/unknownamed/lg-ax-agent)
 
+## 제안 한 줄을 읽고 그 근거까지 돌아가는 법
+
+상품기획안에서 냉장고의 기능을 개선하자는 문장을 발견했다고 해보겠습니다. 검토자가 다음에 알아야 할 것은 어떤 고객 후기가 개선의 근거인지, 제품에 이미 비슷한 기능이 있는지입니다. 뷰어는 같은 저장 세션에서 제안과 근거를 꺼내 한 번의 검토에서 대조할 수 있게 합니다.
+
+시연에는 합성 냉장고 사례를 사용했습니다. 먼저 세션과 결과를 저장하고 내보낸 뒤, 화면 생성기가 정적 HTML과 데이터 파일을 만듭니다. `index.html`은 표시를 담당하고 `view-data.js`는 그 결과에 해당하는 데이터를 제공합니다. 결과를 전달할 때 두 파일을 함께 보관해야 다른 환경에서도 같은 사례를 읽을 수 있습니다. [저장과 내보내기 검증](tests/web/test_visual_viewer.py) · [화면 생성기](web/prototypes/visual-viewer/build_view.py)
+
+황대겸이 제안한 로컬 뷰어의 검토 경위도 확인할 수 있습니다. 이 제안 PR은 병합 없이 종료됐습니다. 위 포크의 합성 자료 시연과 팀이 채택한 변경 이력을 구분하는 근거입니다. [팀의 뷰어 제안 PR #7](https://github.com/2026-LG-kitchen-chicken-team/lg-ax-harness/pull/7)
+
 ## 시연에 사용한 데이터
 
 [뷰어 검증 코드](tests/web/test_visual_viewer.py)에서 냉장고 예시를 저장하고 내보낸 뒤, [화면 생성기](web/prototypes/visual-viewer/build_view.py)로 `index.html`과 `view-data.js`를 만들었습니다. 두 파일을 같은 폴더에 두고 `index.html`을 열면 영상과 같은 방식으로 결과를 읽을 수 있습니다. 제안·후기·기능은 테스트용 합성 자료입니다.
